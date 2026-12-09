@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Offline normalized catalog and search index for energy assets.">
+    <title>Energy Asset Search Index</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17352b; background: #f3f8f4; }
+      body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.6; }
+      header, section { background: white; border: 1px solid #d5e5da; border-radius: 12px; padding: 1.4rem; margin-bottom: 1rem; }
+      h1, h2 { line-height: 1.2; color: #15583d; }
+      code { background: #edf4ee; padding: .12rem .32rem; border-radius: 4px; }
+      a { color: #075f9d; }
+      .eyebrow { color: #507663; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+      .fields { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+      .fields li { background: #e7f2e9; border-radius: 1rem; padding: .3rem .7rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">ECO-SYS · Offline Python service</p>
+      <h1>Energy Asset Search Index</h1>
+      <p>Find normalized energy assets in a compact SQLite-backed catalogue,
+        with predictable field-weighted ranking and explicit filters.</p>
+    </header>
+    <main>
+      <section>
+        <h2>One normalized view of assets</h2>
+        <p>Catalog records cover operational attributes and descriptive terms.
+          Add or update a record in one transaction; its old search terms are
+          replaced atomically.</p>
+        <ul class="fields">
+          <li>name</li><li>technology</li><li>region</li><li>operator</li>
+          <li>status</li><li>capacity</li><li>description</li><li>tags</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Search and filter locally</h2>
+        <p>Unicode-aware token normalization and field weighting favor exact
+          asset names and technologies. Narrow results by technology, region,
+          or lifecycle status. Stable asset-ID tie-breaking keeps repeated
+          searches deterministic.</p>
+      </section>
+      <section>
+        <h2>Run locally</h2>
+        <pre><code>python -m venv .venv
+.venv\Scripts\python -m pip install -e '.[dev]'
+python -m eco_energy_search_index</code></pre>
+        <p>The demonstration uses in-memory SQLite and requires no network
+          access. Read the <a href="architecture.md">architecture notes</a>
+          and the repository README for API and ranking details.</p>
+      </section>
+    </main>
+  </body>
+</html>
