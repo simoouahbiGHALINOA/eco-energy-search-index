@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eco-energy-search-index"
 version = "1.0.0"
-description = "A local inverted-index search engine with ranking, indexing, and exact-match verification."
+description = "An offline normalized energy-asset catalog with ranked local search."
 requires-python = ">=3.11"
 
 [project.optional-dependencies]
