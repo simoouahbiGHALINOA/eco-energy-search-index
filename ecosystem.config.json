@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "ecosystem": "ECO-SYS",
+  "owner": "simoouahbiGHALINOA",
+  "repository": "eco-energy-search-index",
+  "repositoryUrl": "https://github.com/simoouahbiGHALINOA/eco-energy-search-index",
+  "layoutSource": "https://github.com/simoouahbiGHALINOA/simoouahbiGHALINOA.github.io",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/simoouahbiGHALINOA/eco-energy-search-index/blob/main/LICENSE.md",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "secretName": "ECO_ENCRYPTION_KEY",
+    "sealedFile": "ecosystem.sealed.json"
+  }
+}
