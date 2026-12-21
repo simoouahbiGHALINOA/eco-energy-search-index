@@ -41,3 +41,17 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysEnergySearchIndexIndexedDocument {
+  id                 String   @id @default(cuid())
+  ecosystemProjectId String
+  documentKey         String
+  documentType        String
+  content             String
+  metadata            Json?
+  indexedAt           DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, documentType, indexedAt])
+  @@map("eco_energy_search_index_indexeddocuments")
+}
